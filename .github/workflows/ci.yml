@@ -33,7 +33,7 @@ jobs:
       - run: npm run build
       - name: SonarQube Cloud scan
         if: env.SONAR_TOKEN != '' # skipped until the repo owner adds the secret
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
       - run: npm audit --omit=dev --audit-level=high
 
   # The agent end to end in real Chromium: scorecard, accessibility, security over HTTP and the
